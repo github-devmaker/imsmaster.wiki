@@ -3,5 +3,5 @@
 add the styles to angular.json:
 
 "styles": [
-  "node_modules/material-design-icons/iconfont/material-icons.css"
+  "node_modules/material-design-icons-iconfont/dist/material-design-icons.css"
 ]
